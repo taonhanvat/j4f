@@ -1,0 +1,14 @@
+
+for i = 1 to n-1
+  smallestValue = A[i]
+  smallestIndex = i
+  for j = i to n
+    if A[j] < smallestValue
+      smallestIndex = j
+      smallestValue = A[j]
+
+  A[smallestIndex] = A[i]
+  A[i] = smallestValue
+
+*************
+O(n^2)

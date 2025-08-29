@@ -1,0 +1,2 @@
+a/ O(k^2) for each sublist. There are n/k sublists
+    => O(k^2 . n/k) = O(kn)

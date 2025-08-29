@@ -1,0 +1,12 @@
+Increasing Sorted Array A[1:n]. Binary search x in this array
+**********
+
+Search(A, p, q, x)
+  middle = (p + q) / 2
+  if x == A[middle]
+    return middle
+  else if x < A[middle]
+    return Search(A, p, middle - 1, x)
+  else
+    return Search(A, middle + 1, q, x)
+  end

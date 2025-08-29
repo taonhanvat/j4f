@@ -1,0 +1,11 @@
+carry = 0
+for i = n-1 down to 0:
+  result = (A[i] + B[i] + carry)
+  C[i+1] = result (mod 2)
+  if result >= 2 then
+    carry = 1
+  else
+    carry = 0
+  end
+
+C[0] = carry

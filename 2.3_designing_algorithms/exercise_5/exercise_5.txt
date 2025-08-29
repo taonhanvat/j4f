@@ -1,0 +1,21 @@
+Recursive Insertion Decreasing Sort (A[1:n])
+
+Sort(A, newEle)
+  if len(A) == 0
+    A[1] = newEle
+    return A
+  else
+    A = Sort(A[1:n-1], A[n])
+    i = len(A)
+    while i > 0 and newEle > A[i]
+      A[i+1] = A[i]
+      i = i - 1
+
+    A[i+1] = newEle
+    return A
+  end
+  
+InsertionSort(A)
+  Sort(A[1:n-1], A[n])
+
+
